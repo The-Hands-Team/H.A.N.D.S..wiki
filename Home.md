@@ -8,9 +8,9 @@ A 3D desktop that incorporates a file manager and window management with gesture
 
 
 #Things#
-http://git.suckless.org/
-https://tronche.com/gui/x/xlib/
-https://developer.leapmotion.com/
+http://git.suckless.org/  
+https://tronche.com/gui/x/xlib/  
+https://developer.leapmotion.com/  
 
 #To Do#
 Look at Xlib
