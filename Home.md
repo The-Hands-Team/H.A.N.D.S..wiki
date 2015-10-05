@@ -13,8 +13,8 @@ https://tronche.com/gui/x/xlib/
 https://developer.leapmotion.com/  
 
 #To Do#
-Look at Xlib
-Look at dwm
-Look at LeapMotion SDK
-Look into 3D drawing (library)
+Look at Xlib  
+Look at dwm  
+Look at LeapMotion SDK  
+Look into 3D drawing (library)  
 make fun of Zak
