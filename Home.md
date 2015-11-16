@@ -18,3 +18,4 @@ Look at dwm
 Look at LeapMotion SDK  
 Look into 3D drawing (library)  
 make fun of Zak
+Make more hand puns
