@@ -12,6 +12,8 @@ The core technology that enables this project is the [Leap Motion](https://www.l
 
 To display the file system in 3D, we chose to use Irrlicht, an open-source graphics engine. We selected it because it is free and simple to use, but powerful enough to meet the display needs of this project. Also, the graphics section of our project is designed to be portable, being able to interface to OpenGL if nothing better is found on the system; this ensures that it can run anywhere.
 
+![](https://drive.google.com/file/d/0B45jYJ-b9zVRcXpMTnFhZDd3UHM/view?usp=sharing)
+
 ## Interface and Interaction Design
 
 One obstacle with this project is interface design. This includes designing the display of the file system as well as selecting gestures that the user can use to control the program. The display should be clean, informative, and visually appealing, while the input gestures should be intuitive and easy to perform. To facilitate this, we are working closely with a graphic designer; here are some concept videos that capture the look and feel, as well as some features, of our ideal final project.
