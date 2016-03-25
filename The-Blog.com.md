@@ -12,7 +12,7 @@ The core technology that enables this project is the [Leap Motion](https://www.l
 
 To display the file system in 3D, we chose to use Irrlicht, an open-source graphics engine. We selected it because it is free and simple to use, but powerful enough to meet the display needs of this project. Also, the graphics section of our project is designed to be portable, being able to interface to OpenGL if nothing better is found on the system; this ensures that it can run anywhere.
 
-![](https://drive.google.com/open?id=0B45jYJ-b9zVRcXpMTnFhZDd3UHM)
+![](https://github.com/MeapLotion/LeapTop/blob/master/media/Screenshot%20from%202016-03-25%2015-45-32.png)
 
 ## Interface and Interaction Design
 
@@ -20,3 +20,11 @@ One obstacle with this project is interface design. This includes designing the 
 
 [Video 1](https://drive.google.com/file/d/0Bxfxe-7vhx7OVmw4emFJSklNOUk/view?usp=sharing)  
 [Video 2](https://drive.google.com/file/d/0Bxfxe-7vhx7OTm9rZVpvNHV5MFk/view?usp=sharing)
+
+## Progress So Far
+
+For our project, we have created a solid infrastructure for each major technology it utilizes. Our chief Leap Motion Engineer has implemented several basic gestures and started the ground structure for creating more extravagant gestures. On the graphics side, Irrlicht is able to see the current directory and properly display its contents. Soon, more impressive graphics features will be added such as animations and a graphical representation of the overall directory structure. For our application, we have created three separate threads that it is run on: the Leap Motion controller, the main controller (which interprets the gestures and maps them to commands), and the graphics thread.
+
+## What's Next?
+
+Now that our project has a good infrastructure and all of its components are talking to each other, it will be much easier for us to add more features. We will be able to add more custom gestures when the needs arises. We plan on adding a graphical representation of the users hands within the 3D space in order to provide the user with a better idea of what objects they are interacting with. Soon, objects will change color in response to user input. In general, the graphics will go through an overhaul to clean up its overall look and feel.
