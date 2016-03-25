@@ -2,16 +2,19 @@
 
 The goal of our project is to present a gesture-controlled file system navigator. Gesture control is becoming more and more present in Virtual Reality and Augmented Reality. However, these technologies have not yet entered the consumer sphere. This project aims to bring gesture control to the desktop environment to bridge that gap between current and upcoming technologies.
 
+The concept is to display files and directories in a three-dimensional space and to allow the user to interact with these objects using hand gestures.
+
 ## Gesture Capture
 
-For our gesture capture we use the [Leap Motion](https://www.leapmotion.com/). This device uses infrared cameras to provide us with real-time information about users hands. With the Leap Motion API we can capture user gestures and hand locations to enable gesture-based navigation and operations in the file system.
+The core technology that enables this project is the [Leap Motion](https://www.leapmotion.com/). This device uses infrared cameras to detect any hands in its field of view in real-time. The Leap Motion includes an API that exposes a large amount of information about the hands: position information for the palm and fingers (even down to the metacarpal level), vectors representing finger point direction, degree of openness of the fingers, as well as some built-in gesture recognition (such as swiping in a direction or tracing a circle with a finger). The API also allows for the recognition of custom gestures based on all of this data. We use this to enable gesture-based navigation and operations in the file system.
 
 ## 3D Graphics
 
-Irrlicht is the open source 3D graphics engine we have chosen to use for our project. It is simple to use, but powerful enough to make 3D graphics for our application.
+To display the file system in 3D, we chose to use Irrlicht, an open-source graphics engine. We selected it because it is free and simple to use, but powerful enough to meet the display needs of this project. Also, the graphics section of our project is designed to be portable, being able to interface to OpenGL if nothing better is found on the system; this ensures that it can run anywhere.
 
 ## Interface and Interaction Design
 
-We are working closely with a graphic designer to create intuitive gestures as well as insure a good design. Here are some concept videos that show what we are working toward.  
+One obstacle with this project is interface design. This includes designing the display of the file system as well as selecting gestures that the user can use to control the program. The display should be clean, informative, and visually appealing, while the input gestures should be intuitive and easy to perform. To facilitate this, we are working closely with a graphic designer; here are some concept videos that capture the look and feel, as well as some features, of our ideal final project.
+
 [Video 1](https://drive.google.com/file/d/0Bxfxe-7vhx7OVmw4emFJSklNOUk/view?usp=sharing)  
 [Video 2](https://drive.google.com/file/d/0Bxfxe-7vhx7OTm9rZVpvNHV5MFk/view?usp=sharing)
